@@ -1,0 +1,1 @@
+Wir haben das Design unserer App hier erstellt: [Figma](https://www.figma.com/file/WxkezxYfRejwUcSpDPIVVb/BusinessMeetingApp?node-id=0%3A1)
